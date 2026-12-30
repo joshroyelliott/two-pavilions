@@ -160,6 +160,9 @@ let s:attrs = {
       \}
 
 " Theme setup
+" Set by two-pavilions' build: the scheme is dark.
+unlet! g:colors_name
+set background=dark
 let g:colors_name = 'base16-kinkaku'
 
 " Highlighting function

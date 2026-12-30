@@ -1,7 +1,7 @@
 " vi:syntax=vim
 
 " tinted-vim (https://github.com/tinted-theming/tinted-vim)
-" Scheme name: Ginkaku
+" Scheme name: Kinkaku Hiru
 " Scheme author: Josh Elliott
 " Template author: Tinted Theming (https://github.com/tinted-theming)
 
@@ -11,35 +11,35 @@
 "   let g:tinted_shell_path=path/to/shell/scripts
 if !has('gui_running')
   if exists('g:tinted_shell_path')
-    execute 'silent !/bin/sh '.g:tinted_shell_path.'/base16/ginkaku.sh'
+    execute 'silent !/bin/sh '.g:tinted_shell_path.'/base16/kinkaku-hiru.sh'
   endif
 endif
 
 " GUI colors
-let s:gui00        = '19151c'
-let s:gui01        = '211d24'
-let s:gui02        = '302c33'
-let s:gui03        = '8d8c95'
-let s:gui04        = '9da0aa'
-let s:gui05        = 'ced5e1'
-let s:gui06        = 'd9e1ed'
-let s:gui07        = 'e3eaf6'
-let s:gui08        = 'db7d53'
-let s:gui09        = 'c99472'
-let s:gui0A        = 'c9b379'
-let s:gui0B        = 'a6bd96'
-let s:gui0C        = '8bafad'
-let s:gui0D        = '8cafd3'
-let s:gui0E        = 'a199d7'
-let s:gui0F        = 'a9937e'
-let s:gui10        = '19151c'
-let s:gui11        = '19151c'
-let s:gui12        = 'db7d53'
-let s:gui13        = 'c9b379'
-let s:gui14        = 'a6bd96'
-let s:gui15        = '8bafad'
-let s:gui16        = '8cafd3'
-let s:gui17        = 'a199d7'
+let s:gui00        = 'f7ebd7'
+let s:gui01        = 'ebe0cb'
+let s:gui02        = 'dcd1bd'
+let s:gui03        = '9e9684'
+let s:gui04        = '7e7767'
+let s:gui05        = '4d483b'
+let s:gui06        = '3c382b'
+let s:gui07        = '2f2b1e'
+let s:gui08        = '8d3a0c'
+let s:gui09        = '785a4d'
+let s:gui0A        = 'a86f00'
+let s:gui0B        = '70815b'
+let s:gui0C        = '4e6c7e'
+let s:gui0D        = '5073b2'
+let s:gui0E        = '714c99'
+let s:gui0F        = '776933'
+let s:gui10        = 'f7ebd7'
+let s:gui11        = 'f7ebd7'
+let s:gui12        = '8d3a0c'
+let s:gui13        = 'a86f00'
+let s:gui14        = '70815b'
+let s:gui15        = '4e6c7e'
+let s:gui16        = '5073b2'
+let s:gui17        = '714c99'
 
 " Terminal colors
 let s:cterm00  = '00'
@@ -95,22 +95,22 @@ call s:create_color_globals()
 
 " Integrated Terminal colors
 let s:colors = [
-  \ '#19151c',
-  \ '#db7d53',
-  \ '#a6bd96',
-  \ '#c9b379',
-  \ '#8cafd3',
-  \ '#a199d7',
-  \ '#8bafad',
-  \ '#ced5e1',
-  \ '#8d8c95',
-  \ '#db7d53',
-  \ '#a6bd96',
-  \ '#c9b379',
-  \ '#8cafd3',
-  \ '#a199d7',
-  \ '#8bafad',
-  \ '#e3eaf6'
+  \ '#f7ebd7',
+  \ '#8d3a0c',
+  \ '#70815b',
+  \ '#a86f00',
+  \ '#5073b2',
+  \ '#714c99',
+  \ '#4e6c7e',
+  \ '#4d483b',
+  \ '#9e9684',
+  \ '#8d3a0c',
+  \ '#70815b',
+  \ '#a86f00',
+  \ '#5073b2',
+  \ '#714c99',
+  \ '#4e6c7e',
+  \ '#2f2b1e'
 \]
 
 if has('nvim')
@@ -160,7 +160,10 @@ let s:attrs = {
       \}
 
 " Theme setup
-let g:colors_name = 'base16-ginkaku'
+" Set by two-pavilions' build: the scheme is light.
+unlet! g:colors_name
+set background=light
+let g:colors_name = 'base16-kinkaku-hiru'
 
 " Highlighting function
 " Optional variables are attributes and guisp

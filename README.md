@@ -63,7 +63,8 @@ lines, are kept well apart.
 The schemes are in [`schemes/base16`](schemes/base16), in the standard
 [base16](https://github.com/tinted-theming/home) format, so anything that reads
 base16 schemes can use them. Ready-made themes for common apps are in
-[`themes`](themes). Replace `kinkaku` below with `ginkaku` or `kinkaku-hiru` for the
+[`themes`](themes), and the Vim themes are in [`colors`](colors), so the repo
+works as a Vim or Neovim plugin. Replace `kinkaku` below with `ginkaku` or `kinkaku-hiru` for the
 other two.
 
 ### Terminals
@@ -159,14 +160,55 @@ sh themes/shell/sh/base16-kinkaku.sh
 ### Editors and tools
 
 <details>
-<summary>Vim and Neovim</summary>
+<summary>Neovim and Vim</summary>
 
-Copy `themes/vim/base16-kinkaku.vim` to `~/.vim/colors/` (Vim) or
-`~/.config/nvim/colors/` (Neovim), then:
+The repo is a plugin. With [lazy.nvim](https://github.com/folke/lazy.nvim):
+
+```lua
+{
+  "joshroyelliott/two-pavilions",
+  lazy = false,
+  priority = 1000,
+  config = function()
+    vim.cmd.colorscheme("base16-kinkaku")
+  end,
+}
+```
+
+With [vim-plug](https://github.com/junegunn/vim-plug), or Vim on its own:
 
 ```vim
+Plug 'joshroyelliott/two-pavilions'
+" ...after plug#end():
 set termguicolors
 colorscheme base16-kinkaku
+```
+
+Or copy a file from `colors/` to `~/.config/nvim/colors/` (Neovim) or
+`~/.vim/colors/` (Vim). The themes set `background` to light or dark to match, and
+in Neovim they cover Treesitter, LSP and diagnostics.
+</details>
+
+<details>
+<summary>Emacs</summary>
+
+The themes use the [`base16-theme`](https://github.com/tinted-theming/base16-emacs)
+package from MELPA, which themes over 600 faces, built-in and from popular packages.
+With the repo cloned to `~/src/two-pavilions`:
+
+```elisp
+(use-package base16-theme
+  :ensure t
+  :config
+  (add-to-list 'custom-theme-load-path "~/src/two-pavilions/themes/emacs")
+  (load-theme 'base16-kinkaku t))
+```
+
+In Doom Emacs, add `(package! base16-theme)` to `packages.el`, then in `config.el`:
+
+```elisp
+(add-to-list 'custom-theme-load-path "~/src/two-pavilions/themes/emacs")
+(setq doom-theme 'base16-kinkaku)
 ```
 </details>
 
@@ -224,7 +266,7 @@ tinty apply base16-kinkaku
 
 ## Building
 
-The app themes are generated from the schemes with
+The app themes in `themes/` and `colors/` are generated from the schemes with
 [tinted-builder-rust](https://github.com/tinted-theming/tinted-builder-rust) and the
 tinted-theming templates, each pinned to a commit in
 [`tools/build-themes.sh`](tools/build-themes.sh). To regenerate them:
