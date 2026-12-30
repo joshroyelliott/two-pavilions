@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| **Kinkaku** · dark | The Golden Pavilion at dusk in autumn: dark pines for the background, warm parchment text, and the gold leaf as the most colourful accent. |
+| **Kinkaku** · dark | The Golden Pavilion in autumn: dark pines for the background, warm parchment text, and the gold leaf as the most colourful accent. |
 | **Ginkaku** · dark | The Silver Pavilion's garden, calmer and more natural: dark cedar wood for the background, sand-white text, and the pines as the most colourful accent. |
-| **Kinkaku Hiru** · light | Kinkaku's garden by day: dark wood for the text, on warm paper a little below white. |
+| **Kinkaku Hiru** · light | Kinkaku in light: dark wood for the text, on warm paper a little below white. |
 
 <p align="center">
   <img src="assets/palettes.webp" width="634" alt="The sixteen colours of each theme">
