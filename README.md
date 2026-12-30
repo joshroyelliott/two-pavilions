@@ -12,6 +12,10 @@
   <img src="assets/demo.gif" width="800" alt="A desktop with nvim, yazi and lazygit in Ginkaku, then Kinkaku, then Kinkaku Hiru">
 </p>
 
+<p align="center">
+  <img src="assets/screenshots.png" width="830" alt="Neovim with its file explorer and two splits, Python on the left and TOML on the right, in Kinkaku Hiru, Ginkaku and Kinkaku, as three overlapping windows">
+</p>
+
 ## The themes
 
 | | |
