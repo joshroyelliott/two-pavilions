@@ -1,0 +1,47 @@
+# vim: ft=ghostty
+# Ginkaku theme for Ghostty
+# Scheme Author: Josh Elliott
+# Scheme System: base16
+# Template Author: Tinted Terminal (https://github.com/tinted-theming/tinted-terminal)
+
+# Color palette
+palette = 0=#19151c
+palette = 1=#db7d53
+palette = 2=#a6bd96
+palette = 3=#c9b379
+palette = 4=#8cafd3
+palette = 5=#a199d7
+palette = 6=#8bafad
+palette = 7=#ced5e1
+palette = 8=#8d8c95
+palette = 9=#db7d53
+palette = 10=#a6bd96
+palette = 11=#c9b379
+palette = 12=#8cafd3
+palette = 13=#a199d7
+palette = 14=#8bafad
+palette = 15=#e3eaf6
+palette = 16=#c99472
+palette = 17=#a9937e
+palette = 18=#211d24
+palette = 19=#302c33
+palette = 20=#9da0aa
+palette = 21=#d9e1ed
+
+# Foreground & background colors
+background = #19151c
+foreground = #ced5e1
+cursor-color = #ced5e1
+selection-background = #ced5e1
+selection-foreground = #302c33
+search-background = #c9b379
+search-foreground = #211d24
+search-selected-background = #c99472
+search-selected-foreground = #211d24
+
+# Set `macos-icon = custom-style` in your main configuration file to enable theming of the app icon.
+#
+# Set the ghost color to the lightest foreground:
+macos-icon-ghost-color = #e3eaf6
+# Replace the official icon's blue background with the designated bright blue color:
+macos-icon-screen-color = #8cafd3

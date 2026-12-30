@@ -1,0 +1,236 @@
+<p align="center">
+  <img src="assets/logo.png" width="420" alt="Kinkaku / Ginkaku: the golden and silver pavilions sharing one roof, autumn maples and gold on the left, a winter moon and silver on the right">
+</p>
+
+<h1 align="center">Two Pavilions</h1>
+
+<p align="center">
+  Three base16 colour themes taken from photographs of Kinkaku-ji and Ginkaku-ji, in Kyoto.
+</p>
+
+<p align="center">
+  <img src="assets/demo.gif" width="800" alt="A desktop with nvim, yazi and lazygit in Ginkaku, then Kinkaku, then Kinkaku Hiru">
+</p>
+
+## The themes
+
+| | |
+|---|---|
+| **Kinkaku** · dark | The Golden Pavilion at dusk in autumn: dark pines for the background, warm parchment text, and the gold leaf as the most colourful accent. |
+| **Ginkaku** · dark | The Silver Pavilion by winter moonlight, cooler and calmer. Its highlight is a pale moon-yellow. |
+| **Kinkaku Hiru** · light | Kinkaku's garden by day: dark wood for the text, on warm paper a little below white. |
+
+<p align="center">
+  <img src="assets/palettes.webp" width="634" alt="The sixteen colours of each theme">
+</p>
+
+Every accent is sampled from the photos: the gold leaf, maple leaves, pines, the
+pond, the sky. Each one is then moved only as far as it needs to be, until all the
+accents are readable at the same contrast and as distinct as possible from one
+another, including under colour blindness. Red and green, used for errors and diff
+lines, are kept well apart.
+
+<details>
+<summary>All colours</summary>
+
+| | Kinkaku | Ginkaku | Kinkaku Hiru |
+|---|---|---|---|
+| base00 background | `#151812` | `#19151c` | `#f7ebd7` |
+| base01 | `#1d2119` | `#211d24` | `#ebe0cb` |
+| base02 selection | `#2c2f28` | `#302c33` | `#dcd1bd` |
+| base03 comments | `#8e8e84` | `#8d8c95` | `#9e9684` |
+| base04 | `#a4a096` | `#9da0aa` | `#7e7767` |
+| base05 text | `#ddd4c9` | `#ced5e1` | `#4d483b` |
+| base06 | `#e9dfd4` | `#d9e1ed` | `#3c382b` |
+| base07 | `#f2e8de` | `#e3eaf6` | `#2f2b1e` |
+| base08 red | `#dc7c62` | `#db7d53` | `#8d3a0c` |
+| base09 orange | `#db9671` | `#c99472` | `#785a4d` |
+| base0A yellow | `#e5ad3c` | `#c9b379` | `#a86f00` |
+| base0B green | `#aabd94` | `#a6bd96` | `#70815b` |
+| base0C cyan | `#95b0c3` | `#8bafad` | `#4e6c7e` |
+| base0D blue | `#78a2f1` | `#8cafd3` | `#5073b2` |
+| base0E violet | `#c28cd5` | `#a199d7` | `#714c99` |
+| base0F brown | `#b4a58b` | `#a9937e` | `#776933` |
+
+</details>
+
+## Install
+
+The schemes are in [`schemes/base16`](schemes/base16), in the standard
+[base16](https://github.com/tinted-theming/home) format, so anything that reads
+base16 schemes can use them. Ready-made themes for common apps are in
+[`themes`](themes). Replace `kinkaku` below with `ginkaku` or `kinkaku-hiru` for the
+other two.
+
+### Terminals
+
+<details>
+<summary>Alacritty</summary>
+
+Copy `themes/alacritty/base16-kinkaku.toml` to `~/.config/alacritty/themes/`, then in
+`alacritty.toml`:
+
+```toml
+[general]
+import = ["~/.config/alacritty/themes/base16-kinkaku.toml"]
+```
+</details>
+
+<details>
+<summary>foot</summary>
+
+Copy `themes/foot/base16-kinkaku.ini` to `~/.config/foot/themes/`, then in `foot.ini`:
+
+```ini
+[main]
+include=~/.config/foot/themes/base16-kinkaku.ini
+```
+</details>
+
+<details>
+<summary>Ghostty</summary>
+
+Copy `themes/ghostty/base16-kinkaku` to `~/.config/ghostty/themes/`, then in the
+Ghostty config:
+
+```
+theme = base16-kinkaku
+```
+</details>
+
+<details>
+<summary>iTerm2</summary>
+
+Settings → Profiles → Colors → Color Presets… → Import, and choose
+`themes/iterm2/base16-kinkaku.itermcolors`.
+</details>
+
+<details>
+<summary>kitty</summary>
+
+Copy `themes/kitty/base16-kinkaku.conf` to `~/.config/kitty/themes/`, then in
+`kitty.conf`:
+
+```
+include themes/base16-kinkaku.conf
+```
+</details>
+
+<details>
+<summary>Konsole</summary>
+
+Copy `themes/konsole/base16-kinkaku.colorscheme` to `~/.local/share/konsole/`, then
+choose it under Settings → Edit Current Profile → Appearance.
+</details>
+
+<details>
+<summary>WezTerm</summary>
+
+In `wezterm.lua`, point WezTerm at the themes and pick one by file name:
+
+```lua
+config.color_scheme_dirs = { '/path/to/two-pavilions/themes/wezterm' }
+config.color_scheme = 'base16-kinkaku'
+```
+</details>
+
+<details>
+<summary>Windows Terminal</summary>
+
+Add the object in `themes/windows-terminal/base16-kinkaku.theme` to the `schemes`
+array in `settings.json`, then choose **Kinkaku** as the profile's colour scheme.
+</details>
+
+<details>
+<summary>Any terminal, from the shell</summary>
+
+`themes/shell` holds [tinted-shell](https://github.com/tinted-theming/tinted-shell)
+scripts that set the terminal's palette with escape codes:
+
+```sh
+sh themes/shell/sh/base16-kinkaku.sh
+```
+</details>
+
+### Editors and tools
+
+<details>
+<summary>Vim and Neovim</summary>
+
+Copy `themes/vim/base16-kinkaku.vim` to `~/.vim/colors/` (Vim) or
+`~/.config/nvim/colors/` (Neovim), then:
+
+```vim
+set termguicolors
+colorscheme base16-kinkaku
+```
+</details>
+
+<details>
+<summary>Helix</summary>
+
+Copy `themes/helix/base16-kinkaku.toml` to `~/.config/helix/themes/`, then in
+`config.toml`:
+
+```toml
+theme = "base16-kinkaku"
+```
+</details>
+
+<details>
+<summary>tmux</summary>
+
+```
+source-file /path/to/two-pavilions/themes/tmux/base16-kinkaku.conf
+```
+</details>
+
+<details>
+<summary>fzf</summary>
+
+In your shell's startup file:
+
+```sh
+source /path/to/two-pavilions/themes/fzf/sh/base16-kinkaku.sh
+```
+
+For fish, use `themes/fzf/fish/base16-kinkaku.fish`.
+</details>
+
+### Theme managers
+
+<details>
+<summary>Stylix (NixOS / Home Manager)</summary>
+
+```nix
+stylix.base16Scheme = ./two-pavilions/schemes/base16/kinkaku.yaml;
+```
+</details>
+
+<details>
+<summary>Tinty</summary>
+
+Copy the files in `schemes/base16` to
+`~/.local/share/tinted-theming/tinty/custom-schemes/base16/`, then:
+
+```sh
+tinty apply base16-kinkaku
+```
+</details>
+
+## Building
+
+The app themes are generated from the schemes with
+[tinted-builder-rust](https://github.com/tinted-theming/tinted-builder-rust) and the
+tinted-theming templates, each pinned to a commit in
+[`tools/build-themes.sh`](tools/build-themes.sh). To regenerate them:
+
+```sh
+cargo install tinted-builder-rust
+tools/build-themes.sh
+```
+
+## License
+
+[MIT](LICENSE). The app themes are built from the
+[tinted-theming](https://github.com/tinted-theming) templates, which are also MIT.

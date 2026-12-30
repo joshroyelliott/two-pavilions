@@ -1,0 +1,43 @@
+# base16 Kinkaku Hiru
+# Scheme author: Josh Elliott
+# Template author: Tinted Theming (https://github.com/tinted-theming/tinted-termihal)
+
+[colors]
+background = "#f7ebd7"
+foreground = "#4d483b"
+
+cursor_bg = "#4d483b"
+cursor_border = "#4d483b"
+cursor_fg = "#f7ebd7"
+
+selection_bg = "#4d483b"
+selection_fg = "#dcd1bd"
+
+ansi = [
+  "#f7ebd7",
+  "#8d3a0c",
+  "#70815b",
+  "#a86f00",
+  "#5073b2",
+  "#714c99",
+  "#4e6c7e",
+  "#4d483b"
+]
+brights = [
+  "#9e9684",
+  "#8d3a0c",
+  "#70815b",
+  "#a86f00",
+  "#5073b2",
+  "#714c99",
+  "#4e6c7e",
+  "#2f2b1e"
+]
+
+[colors.indexed]
+16 = "#785a4d"
+17 = "#776933"
+18 = "#ebe0cb"
+19 = "#dcd1bd"
+20 = "#7e7767"
+21 = "#3c382b"

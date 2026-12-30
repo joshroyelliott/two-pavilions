@@ -1,0 +1,43 @@
+# base16 Ginkaku
+# Scheme author: Josh Elliott
+# Template author: Tinted Theming (https://github.com/tinted-theming/tinted-termihal)
+
+[colors]
+background = "#19151c"
+foreground = "#ced5e1"
+
+cursor_bg = "#ced5e1"
+cursor_border = "#ced5e1"
+cursor_fg = "#19151c"
+
+selection_bg = "#ced5e1"
+selection_fg = "#302c33"
+
+ansi = [
+  "#19151c",
+  "#db7d53",
+  "#a6bd96",
+  "#c9b379",
+  "#8cafd3",
+  "#a199d7",
+  "#8bafad",
+  "#ced5e1"
+]
+brights = [
+  "#8d8c95",
+  "#db7d53",
+  "#a6bd96",
+  "#c9b379",
+  "#8cafd3",
+  "#a199d7",
+  "#8bafad",
+  "#e3eaf6"
+]
+
+[colors.indexed]
+16 = "#c99472"
+17 = "#a9937e"
+18 = "#211d24"
+19 = "#302c33"
+20 = "#9da0aa"
+21 = "#d9e1ed"
