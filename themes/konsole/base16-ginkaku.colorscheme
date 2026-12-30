@@ -1,20 +1,20 @@
 [Background]
-Color=25,21,28
+Color=28,22,14
 
 [BackgroundFaint]
-Color=25,21,28
+Color=28,22,14
 
 [BackgroundIntense]
-Color=25,21,28
+Color=28,22,14
 
 [Color0]
-Color=25,21,28
+Color=28,22,14
 
 [Color0Faint]
-Color=25,21,28
+Color=28,22,14
 
 [Color0Intense]
-Color=141,140,149
+Color=147,140,132
 
 [Color1]
 Color=219,125,83
@@ -26,67 +26,67 @@ Color=219,125,83
 Color=219,125,83
 
 [Color2]
-Color=166,189,150
+Color=143,192,140
 
 [Color2Faint]
-Color=166,189,150
+Color=143,192,140
 
 [Color2Intense]
-Color=166,189,150
+Color=143,192,140
 
 [Color3]
-Color=201,179,121
+Color=200,177,119
 
 [Color3Faint]
-Color=201,179,121
+Color=200,177,119
 
 [Color3Intense]
-Color=201,179,121
+Color=200,177,119
 
 [Color4]
-Color=140,175,211
+Color=139,174,210
 
 [Color4Faint]
-Color=140,175,211
+Color=139,174,210
 
 [Color4Intense]
-Color=140,175,211
+Color=139,174,210
 
 [Color5]
-Color=161,153,215
+Color=162,154,216
 
 [Color5Faint]
-Color=161,153,215
+Color=162,154,216
 
 [Color5Intense]
-Color=161,153,215
+Color=162,154,216
 
 [Color6]
-Color=139,175,173
+Color=139,176,173
 
 [Color6Faint]
-Color=139,175,173
+Color=139,176,173
 
 [Color6Intense]
-Color=139,175,173
+Color=139,176,173
 
 [Color7]
-Color=206,213,225
+Color=217,212,207
 
 [Color7Faint]
-Color=206,213,225
+Color=217,212,207
 
 [Color7Intense]
-Color=227,234,246
+Color=238,233,228
 
 [Foreground]
-Color=206,213,225
+Color=217,212,207
 
 [ForegroundFaint]
-Color=206,213,225
+Color=217,212,207
 
 [ForegroundIntense]
-Color=227,234,246
+Color=238,233,228
 
 [General]
 Description=Ginkaku

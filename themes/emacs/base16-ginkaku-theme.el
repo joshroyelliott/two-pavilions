@@ -12,22 +12,22 @@
 (require 'base16-theme)
 
 (defvar base16-ginkaku-theme-colors
-  '(:base00 "#19151c"
-    :base01 "#211d24"
-    :base02 "#302c33"
-    :base03 "#8d8c95"
-    :base04 "#9da0aa"
-    :base05 "#ced5e1"
-    :base06 "#d9e1ed"
-    :base07 "#e3eaf6"
+  '(:base00 "#1c160e"
+    :base01 "#251e16"
+    :base02 "#342c24"
+    :base03 "#938c84"
+    :base04 "#a59f99"
+    :base05 "#d9d4cf"
+    :base06 "#e4e0db"
+    :base07 "#eee9e4"
     :base08 "#db7d53"
-    :base09 "#c99472"
-    :base0A "#c9b379"
-    :base0B "#a6bd96"
-    :base0C "#8bafad"
-    :base0D "#8cafd3"
-    :base0E "#a199d7"
-    :base0F "#a9937e")
+    :base09 "#c6926f"
+    :base0A "#c8b177"
+    :base0B "#8fc08c"
+    :base0C "#8bb0ad"
+    :base0D "#8baed2"
+    :base0E "#a29ad8"
+    :base0F "#ae9981")
   "All colors for Base16 Ginkaku are defined here.")
 
 ;; Define the theme

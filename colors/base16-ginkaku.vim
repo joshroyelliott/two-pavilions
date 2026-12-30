@@ -16,30 +16,30 @@ if !has('gui_running')
 endif
 
 " GUI colors
-let s:gui00        = '19151c'
-let s:gui01        = '211d24'
-let s:gui02        = '302c33'
-let s:gui03        = '8d8c95'
-let s:gui04        = '9da0aa'
-let s:gui05        = 'ced5e1'
-let s:gui06        = 'd9e1ed'
-let s:gui07        = 'e3eaf6'
+let s:gui00        = '1c160e'
+let s:gui01        = '251e16'
+let s:gui02        = '342c24'
+let s:gui03        = '938c84'
+let s:gui04        = 'a59f99'
+let s:gui05        = 'd9d4cf'
+let s:gui06        = 'e4e0db'
+let s:gui07        = 'eee9e4'
 let s:gui08        = 'db7d53'
-let s:gui09        = 'c99472'
-let s:gui0A        = 'c9b379'
-let s:gui0B        = 'a6bd96'
-let s:gui0C        = '8bafad'
-let s:gui0D        = '8cafd3'
-let s:gui0E        = 'a199d7'
-let s:gui0F        = 'a9937e'
-let s:gui10        = '19151c'
-let s:gui11        = '19151c'
+let s:gui09        = 'c6926f'
+let s:gui0A        = 'c8b177'
+let s:gui0B        = '8fc08c'
+let s:gui0C        = '8bb0ad'
+let s:gui0D        = '8baed2'
+let s:gui0E        = 'a29ad8'
+let s:gui0F        = 'ae9981'
+let s:gui10        = '1c160e'
+let s:gui11        = '1c160e'
 let s:gui12        = 'db7d53'
-let s:gui13        = 'c9b379'
-let s:gui14        = 'a6bd96'
-let s:gui15        = '8bafad'
-let s:gui16        = '8cafd3'
-let s:gui17        = 'a199d7'
+let s:gui13        = 'c8b177'
+let s:gui14        = '8fc08c'
+let s:gui15        = '8bb0ad'
+let s:gui16        = '8baed2'
+let s:gui17        = 'a29ad8'
 
 " Terminal colors
 let s:cterm00  = '00'
@@ -95,22 +95,22 @@ call s:create_color_globals()
 
 " Integrated Terminal colors
 let s:colors = [
-  \ '#19151c',
+  \ '#1c160e',
   \ '#db7d53',
-  \ '#a6bd96',
-  \ '#c9b379',
-  \ '#8cafd3',
-  \ '#a199d7',
-  \ '#8bafad',
-  \ '#ced5e1',
-  \ '#8d8c95',
+  \ '#8fc08c',
+  \ '#c8b177',
+  \ '#8baed2',
+  \ '#a29ad8',
+  \ '#8bb0ad',
+  \ '#d9d4cf',
+  \ '#938c84',
   \ '#db7d53',
-  \ '#a6bd96',
-  \ '#c9b379',
-  \ '#8cafd3',
-  \ '#a199d7',
-  \ '#8bafad',
-  \ '#e3eaf6'
+  \ '#8fc08c',
+  \ '#c8b177',
+  \ '#8baed2',
+  \ '#a29ad8',
+  \ '#8bb0ad',
+  \ '#eee9e4'
 \]
 
 if has('nvim')

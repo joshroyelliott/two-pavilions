@@ -5,30 +5,30 @@
 # Template author: Tinted Theming (https://github.com/tinted-theming)
 export BASE16_THEME=ginkaku
 
-color00="19/15/1c" # Base 00 - Black
+color00="1c/16/0e" # Base 00 - Black
 color01="db/7d/53" # Base 08 - Red
-color02="a6/bd/96" # Base 0B - Green
-color03="c9/b3/79" # Base 0A - Yellow
-color04="8c/af/d3" # Base 0D - Blue
-color05="a1/99/d7" # Base 0E - Magenta
-color06="8b/af/ad" # Base 0C - Cyan
-color07="ce/d5/e1" # Base 05 - White
-color08="8d/8c/95" # Base 03 - Bright Black
+color02="8f/c0/8c" # Base 0B - Green
+color03="c8/b1/77" # Base 0A - Yellow
+color04="8b/ae/d2" # Base 0D - Blue
+color05="a2/9a/d8" # Base 0E - Magenta
+color06="8b/b0/ad" # Base 0C - Cyan
+color07="d9/d4/cf" # Base 05 - White
+color08="93/8c/84" # Base 03 - Bright Black
 color09="$color01" # Base 08 - Bright Red
 color10="$color02" # Base 0B - Bright Green
 color11="$color03" # Base 0A - Bright Yellow
 color12="$color04" # Base 0D - Bright Blue
 color13="$color05" # Base 0E - Bright Magenta
 color14="$color06" # Base 0C - Bright Cyan
-color15="e3/ea/f6" # Base 07 - Bright White
-color16="c9/94/72" # Base 09
-color17="a9/93/7e" # Base 0F
-color18="21/1d/24" # Base 01
-color19="30/2c/33" # Base 02
-color20="9d/a0/aa" # Base 04
-color21="d9/e1/ed" # Base 06
-color_foreground="ce/d5/e1" # Base 05
-color_background="19/15/1c" # Base 00
+color15="ee/e9/e4" # Base 07 - Bright White
+color16="c6/92/6f" # Base 09
+color17="ae/99/81" # Base 0F
+color18="25/1e/16" # Base 01
+color19="34/2c/24" # Base 02
+color20="a5/9f/99" # Base 04
+color21="e4/e0/db" # Base 06
+color_foreground="d9/d4/cf" # Base 05
+color_background="1c/16/0e" # Base 00
 
 if [ -z "$TTY" ] && ! TTY=$(tty) || [ ! -w "$TTY" ]; then
   put_template() { true; }
@@ -84,13 +84,13 @@ put_template 21 "$color21"
 # foreground / background / cursor color
 if [ -n "$ITERM_SESSION_ID" ]; then
   # iTerm2 proprietary escape codes
-  put_template_custom Pg ced5e1 # foreground
-  put_template_custom Ph 19151c # background
-  put_template_custom Pi ced5e1 # bold color
-  put_template_custom Pj 302c33 # selection color
-  put_template_custom Pk ced5e1 # selected text color
-  put_template_custom Pl ced5e1 # cursor
-  put_template_custom Pm 19151c # cursor text
+  put_template_custom Pg d9d4cf # foreground
+  put_template_custom Ph 1c160e # background
+  put_template_custom Pi d9d4cf # bold color
+  put_template_custom Pj 342c24 # selection color
+  put_template_custom Pk d9d4cf # selected text color
+  put_template_custom Pl d9d4cf # cursor
+  put_template_custom Pm 1c160e # cursor text
 else
   put_template_var 10 "$color_foreground"
   if [ "$BASE16_SHELL_SET_BACKGROUND" != false ]; then
@@ -133,20 +133,20 @@ unset color_background
 
 # Optionally export variables
 if [ -n "$TINTED_SHELL_ENABLE_BASE16_VARS" ] || [ -n "$BASE16_SHELL_ENABLE_VARS" ]; then
-  export BASE16_COLOR_00_HEX="19151c"
-  export BASE16_COLOR_01_HEX="211d24"
-  export BASE16_COLOR_02_HEX="302c33"
-  export BASE16_COLOR_03_HEX="8d8c95"
-  export BASE16_COLOR_04_HEX="9da0aa"
-  export BASE16_COLOR_05_HEX="ced5e1"
-  export BASE16_COLOR_06_HEX="d9e1ed"
-  export BASE16_COLOR_07_HEX="e3eaf6"
+  export BASE16_COLOR_00_HEX="1c160e"
+  export BASE16_COLOR_01_HEX="251e16"
+  export BASE16_COLOR_02_HEX="342c24"
+  export BASE16_COLOR_03_HEX="938c84"
+  export BASE16_COLOR_04_HEX="a59f99"
+  export BASE16_COLOR_05_HEX="d9d4cf"
+  export BASE16_COLOR_06_HEX="e4e0db"
+  export BASE16_COLOR_07_HEX="eee9e4"
   export BASE16_COLOR_08_HEX="db7d53"
-  export BASE16_COLOR_09_HEX="c99472"
-  export BASE16_COLOR_0A_HEX="c9b379"
-  export BASE16_COLOR_0B_HEX="a6bd96"
-  export BASE16_COLOR_0C_HEX="8bafad"
-  export BASE16_COLOR_0D_HEX="8cafd3"
-  export BASE16_COLOR_0E_HEX="a199d7"
-  export BASE16_COLOR_0F_HEX="a9937e"
+  export BASE16_COLOR_09_HEX="c6926f"
+  export BASE16_COLOR_0A_HEX="c8b177"
+  export BASE16_COLOR_0B_HEX="8fc08c"
+  export BASE16_COLOR_0C_HEX="8bb0ad"
+  export BASE16_COLOR_0D_HEX="8baed2"
+  export BASE16_COLOR_0E_HEX="a29ad8"
+  export BASE16_COLOR_0F_HEX="ae9981"
 fi

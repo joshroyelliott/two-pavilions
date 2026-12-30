@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" width="420" alt="Kinkaku / Ginkaku: the golden and silver pavilions sharing one roof, autumn maples and gold on the left, a winter moon and silver on the right">
+  <img src="assets/logo.png" width="420" alt="Kinkaku / Ginkaku: the golden and silver pavilions sharing one roof, maple leaves and gold reflections on the left, a pine sprig and raked sand on the right">
 </p>
 
 <h1 align="center">Two Pavilions</h1>
@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | **Kinkaku** · dark | The Golden Pavilion at dusk in autumn: dark pines for the background, warm parchment text, and the gold leaf as the most colourful accent. |
-| **Ginkaku** · dark | The Silver Pavilion by winter moonlight, cooler and calmer. Its highlight is a pale moon-yellow. |
+| **Ginkaku** · dark | The Silver Pavilion's garden, calmer and more natural: dark cedar wood for the background, sand-white text, and the pines as the most colourful accent. |
 | **Kinkaku Hiru** · light | Kinkaku's garden by day: dark wood for the text, on warm paper a little below white. |
 
 <p align="center">
@@ -39,22 +39,22 @@ lines, are kept well apart.
 
 | | Kinkaku | Ginkaku | Kinkaku Hiru |
 |---|---|---|---|
-| base00 background | `#151812` | `#19151c` | `#f7ebd7` |
-| base01 | `#1d2119` | `#211d24` | `#ebe0cb` |
-| base02 selection | `#2c2f28` | `#302c33` | `#dcd1bd` |
-| base03 comments | `#8e8e84` | `#8d8c95` | `#9e9684` |
-| base04 | `#a4a096` | `#9da0aa` | `#7e7767` |
-| base05 text | `#ddd4c9` | `#ced5e1` | `#4d483b` |
-| base06 | `#e9dfd4` | `#d9e1ed` | `#3c382b` |
-| base07 | `#f2e8de` | `#e3eaf6` | `#2f2b1e` |
+| base00 background | `#151812` | `#1c160e` | `#f7ebd7` |
+| base01 | `#1d2119` | `#251e16` | `#ebe0cb` |
+| base02 selection | `#2c2f28` | `#342c24` | `#dcd1bd` |
+| base03 comments | `#8e8e84` | `#938c84` | `#9e9684` |
+| base04 | `#a4a096` | `#a59f99` | `#7e7767` |
+| base05 text | `#ddd4c9` | `#d9d4cf` | `#4d483b` |
+| base06 | `#e9dfd4` | `#e4e0db` | `#3c382b` |
+| base07 | `#f2e8de` | `#eee9e4` | `#2f2b1e` |
 | base08 red | `#dc7c62` | `#db7d53` | `#8d3a0c` |
-| base09 orange | `#db9671` | `#c99472` | `#785a4d` |
-| base0A yellow | `#e5ad3c` | `#c9b379` | `#a86f00` |
-| base0B green | `#aabd94` | `#a6bd96` | `#70815b` |
-| base0C cyan | `#95b0c3` | `#8bafad` | `#4e6c7e` |
-| base0D blue | `#78a2f1` | `#8cafd3` | `#5073b2` |
-| base0E violet | `#c28cd5` | `#a199d7` | `#714c99` |
-| base0F brown | `#b4a58b` | `#a9937e` | `#776933` |
+| base09 orange | `#db9671` | `#c6926f` | `#785a4d` |
+| base0A yellow | `#e5ad3c` | `#c8b177` | `#a86f00` |
+| base0B green | `#aabd94` | `#8fc08c` | `#70815b` |
+| base0C cyan | `#95b0c3` | `#8bb0ad` | `#4e6c7e` |
+| base0D blue | `#78a2f1` | `#8baed2` | `#5073b2` |
+| base0E violet | `#c28cd5` | `#a29ad8` | `#714c99` |
+| base0F brown | `#b4a58b` | `#ae9981` | `#776933` |
 
 </details>
 

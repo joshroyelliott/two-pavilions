@@ -4,30 +4,30 @@
 # Scheme author: Josh Elliott
 # Template author: Tinted Theming (https://github.com/tinted-theming)
 
-set -l color00 "19/15/1c" # Base 00 - Black
+set -l color00 "1c/16/0e" # Base 00 - Black
 set -l color01 "db/7d/53" # Base 08 - Red
-set -l color02 "a6/bd/96" # Base 0B - Green
-set -l color03 "c9/b3/79" # Base 0A - Yellow
-set -l color04 "8c/af/d3" # Base 0D - Blue
-set -l color05 "a1/99/d7" # Base 0E - Magenta
-set -l color06 "8b/af/ad" # Base 0C - Cyan
-set -l color07 "ce/d5/e1" # Base 05 - White
-set -l color08 "8d/8c/95" # Base 03 - Bright Black
+set -l color02 "8f/c0/8c" # Base 0B - Green
+set -l color03 "c8/b1/77" # Base 0A - Yellow
+set -l color04 "8b/ae/d2" # Base 0D - Blue
+set -l color05 "a2/9a/d8" # Base 0E - Magenta
+set -l color06 "8b/b0/ad" # Base 0C - Cyan
+set -l color07 "d9/d4/cf" # Base 05 - White
+set -l color08 "93/8c/84" # Base 03 - Bright Black
 set -l color09 "$color01" # Base 08 - Bright Red
 set -l color10 "$color02" # Base 0B - Bright Green
 set -l color11 "$color03" # Base 0A - Bright Yellow
 set -l color12 "$color04" # Base 0D - Bright Blue
 set -l color13 "$color05" # Base 0E - Bright Magenta
 set -l color14 "$color06" # Base 0C - Bright Cyan
-set -l color15 "e3/ea/f6" # Base 07 - Bright White
-set -l color16 "c9/94/72" # Base 09
-set -l color17 "a9/93/7e" # Base 0F
-set -l color18 "21/1d/24" # Base 01
-set -l color19 "30/2c/33" # Base 02
-set -l color20 "9d/a0/aa" # Base 04
-set -l color21 "d9/e1/ed" # Base 06
-set -l color_foreground "ce/d5/e1" # Base 05
-set -l color_background "19/15/1c" # Base 00
+set -l color15 "ee/e9/e4" # Base 07 - Bright White
+set -l color16 "c6/92/6f" # Base 09
+set -l color17 "ae/99/81" # Base 0F
+set -l color18 "25/1e/16" # Base 01
+set -l color19 "34/2c/24" # Base 02
+set -l color20 "a5/9f/99" # Base 04
+set -l color21 "e4/e0/db" # Base 06
+set -l color_foreground "d9/d4/cf" # Base 05
+set -l color_background "1c/16/0e" # Base 00
 
 if test -z "$TTY"
   set -gx TTY (tty)
@@ -85,13 +85,13 @@ put_template 21 $color21
 
 # foreground / background / cursor color
 if test -n "$ITERM_SESSION_ID"
-  put_template_custom Pg ced5e1 # foreground
-  put_template_custom Ph 19151c # background
-  put_template_custom Pi ced5e1 # bold color
-  put_template_custom Pj 302c33 # selection color
-  put_template_custom Pk ced5e1 # selected text color
-  put_template_custom Pl ced5e1 # cursor
-  put_template_custom Pm 19151c # cursor text
+  put_template_custom Pg d9d4cf # foreground
+  put_template_custom Ph 1c160e # background
+  put_template_custom Pi d9d4cf # bold color
+  put_template_custom Pj 342c24 # selection color
+  put_template_custom Pk d9d4cf # selected text color
+  put_template_custom Pl d9d4cf # cursor
+  put_template_custom Pm 1c160e # cursor text
 else
   put_template_var 10 $color_foreground
   if test "$BASE16_SHELL_SET_BACKGROUND" != false
@@ -113,11 +113,11 @@ set -U fish_color_error brred
 set -U fish_color_param brcyan
 set -U fish_color_valid_path --underline
 set -U fish_color_option brcyan --italics
-set -U fish_color_comment 8d8c95
-set -U fish_color_selection d9e1ed --background=302c33
+set -U fish_color_comment 938c84
+set -U fish_color_selection e4e0db --background=342c24
 set -U fish_color_operator magenta
-set -U fish_color_escape c99472
-set -U fish_color_autosuggestion 8d8c95
+set -U fish_color_escape c6926f
+set -U fish_color_autosuggestion 938c84
 set -U fish_color_cwd green
 set -U fish_color_cwd_root red
 set -U fish_color_user brgreen
@@ -125,17 +125,17 @@ set -U fish_color_host normal
 set -U fish_color_host_remote normal
 set -U fish_color_status red
 set -U fish_color_cancel -r
-set -U fish_color_search_match yellow --background=302c33
+set -U fish_color_search_match yellow --background=342c24
 set -U fish_color_history_current --underline=curly
-set -U fish_pager_color_progress 211d24 --background=9da0aa
-set -U fish_pager_color_background --background=19151c
+set -U fish_pager_color_progress 251e16 --background=a59f99
+set -U fish_pager_color_background --background=1c160e
 set -U fish_pager_color_prefix --bold --italics
 set -U fish_pager_color_completion normal
-set -U fish_pager_color_description c99472
-set -U fish_pager_color_selected_background --background=302c33
-set -U fish_pager_color_selected_prefix --bold --italics --background=302c33
+set -U fish_pager_color_description c6926f
+set -U fish_pager_color_selected_background --background=342c24
+set -U fish_pager_color_selected_prefix --bold --italics --background=342c24
 set -U fish_pager_color_selected_completion normal
-set -U fish_pager_color_description c99472
+set -U fish_pager_color_description c6926f
 
 # clean up
 set -e color00
@@ -174,20 +174,20 @@ set -Ux BASE16_THEME ginkaku
 
 # Optionally export variables
 if test -n "$TINTED_SHELL_ENABLE_BASE16_VARS"; or test -n "$BASE16_SHELL_ENABLE_VARS"
-  set -gx BASE16_COLOR_00_HEX "19151c"
-  set -gx BASE16_COLOR_01_HEX "211d24"
-  set -gx BASE16_COLOR_02_HEX "302c33"
-  set -gx BASE16_COLOR_03_HEX "8d8c95"
-  set -gx BASE16_COLOR_04_HEX "9da0aa"
-  set -gx BASE16_COLOR_05_HEX "ced5e1"
-  set -gx BASE16_COLOR_06_HEX "d9e1ed"
-  set -gx BASE16_COLOR_07_HEX "e3eaf6"
+  set -gx BASE16_COLOR_00_HEX "1c160e"
+  set -gx BASE16_COLOR_01_HEX "251e16"
+  set -gx BASE16_COLOR_02_HEX "342c24"
+  set -gx BASE16_COLOR_03_HEX "938c84"
+  set -gx BASE16_COLOR_04_HEX "a59f99"
+  set -gx BASE16_COLOR_05_HEX "d9d4cf"
+  set -gx BASE16_COLOR_06_HEX "e4e0db"
+  set -gx BASE16_COLOR_07_HEX "eee9e4"
   set -gx BASE16_COLOR_08_HEX "db7d53"
-  set -gx BASE16_COLOR_09_HEX "c99472"
-  set -gx BASE16_COLOR_0A_HEX "c9b379"
-  set -gx BASE16_COLOR_0B_HEX "a6bd96"
-  set -gx BASE16_COLOR_0C_HEX "8bafad"
-  set -gx BASE16_COLOR_0D_HEX "8cafd3"
-  set -gx BASE16_COLOR_0E_HEX "a199d7"
-  set -gx BASE16_COLOR_0F_HEX "a9937e"
+  set -gx BASE16_COLOR_09_HEX "c6926f"
+  set -gx BASE16_COLOR_0A_HEX "c8b177"
+  set -gx BASE16_COLOR_0B_HEX "8fc08c"
+  set -gx BASE16_COLOR_0C_HEX "8bb0ad"
+  set -gx BASE16_COLOR_0D_HEX "8baed2"
+  set -gx BASE16_COLOR_0E_HEX "a29ad8"
+  set -gx BASE16_COLOR_0F_HEX "ae9981"
 end

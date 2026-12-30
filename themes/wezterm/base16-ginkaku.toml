@@ -3,41 +3,41 @@
 # Template author: Tinted Theming (https://github.com/tinted-theming/tinted-termihal)
 
 [colors]
-background = "#19151c"
-foreground = "#ced5e1"
+background = "#1c160e"
+foreground = "#d9d4cf"
 
-cursor_bg = "#ced5e1"
-cursor_border = "#ced5e1"
-cursor_fg = "#19151c"
+cursor_bg = "#d9d4cf"
+cursor_border = "#d9d4cf"
+cursor_fg = "#1c160e"
 
-selection_bg = "#ced5e1"
-selection_fg = "#302c33"
+selection_bg = "#d9d4cf"
+selection_fg = "#342c24"
 
 ansi = [
-  "#19151c",
+  "#1c160e",
   "#db7d53",
-  "#a6bd96",
-  "#c9b379",
-  "#8cafd3",
-  "#a199d7",
-  "#8bafad",
-  "#ced5e1"
+  "#8fc08c",
+  "#c8b177",
+  "#8baed2",
+  "#a29ad8",
+  "#8bb0ad",
+  "#d9d4cf"
 ]
 brights = [
-  "#8d8c95",
+  "#938c84",
   "#db7d53",
-  "#a6bd96",
-  "#c9b379",
-  "#8cafd3",
-  "#a199d7",
-  "#8bafad",
-  "#e3eaf6"
+  "#8fc08c",
+  "#c8b177",
+  "#8baed2",
+  "#a29ad8",
+  "#8bb0ad",
+  "#eee9e4"
 ]
 
 [colors.indexed]
-16 = "#c99472"
-17 = "#a9937e"
-18 = "#211d24"
-19 = "#302c33"
-20 = "#9da0aa"
-21 = "#d9e1ed"
+16 = "#c6926f"
+17 = "#ae9981"
+18 = "#251e16"
+19 = "#342c24"
+20 = "#a59f99"
+21 = "#e4e0db"
