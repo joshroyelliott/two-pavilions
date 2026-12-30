@@ -5,7 +5,7 @@
 <h1 align="center">Two Pavilions</h1>
 
 <p align="center">
-  Three base16 colour themes taken from photographs of Kinkaku-ji and Ginkaku-ji, in Kyoto.
+  Three base16 colour themes inspired by the Kinkaku-ji and Ginkaku-ji temples in Kyoto, Japan.
 </p>
 
 <p align="center">
